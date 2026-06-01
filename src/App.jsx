@@ -18,7 +18,7 @@ const noTexts = [
 ];
 
 const finalMessage =
-  "Şansa tanışmamıza rağmen hayatıma giren en nadide parçasın. Seni tanıdığım için çok şanslıyım birtanem. Umarım hep birlikte oluruz 🤍";
+  "Şansa tanışmamıza rağmen, ihtimallere dayalı konuşmamıza rağmen, hayatıma ani bir adım atmana ve beni şaşırtmana rağmen hayatıma giren en güzel parçasın sevgilim. Umarım bütün doğum günlerini beraber kutlarız. Seni seviyorum🤍 -kerem ";
 
 function Confetti() {
   const pieces = useMemo(
@@ -329,8 +329,8 @@ export default function App() {
                   <Sparkles color="#ec4899" size={36} />
                 </motion.div>
 
-                <h2>Güzel seçim :)</h2>
-                <p className="sub">Şimdi küçük bir sürpriz var.</p>
+                <h2>İşte bunu duymak istiyordum🤍</h2>
+                <p className="sub">Sana söylemek istediğim bir şey var spenyam</p>
 
                 <motion.button
                   className="btn messageBtn"
@@ -338,7 +338,7 @@ export default function App() {
                   transition={{ repeat: Infinity, duration: 1.4 }}
                   onClick={() => setShowMessage(true)}
                 >
-                  Mesajı Gör
+                  Mesajımı Oku 🤍
                 </motion.button>
 
                 {showMessage && (
